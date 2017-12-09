@@ -1,4 +1,3 @@
 # Bio
-![](https://avatars0.githubusercontent.com/u/11500871?s=400&v=4)
 
-<img src="https://avatars0.githubusercontent.com/u/11500871?s=400&v=4" width="20" height="20" />
+<img src="https://avatars0.githubusercontent.com/u/11500871?s=400&v=4" width="256" height="256" />
