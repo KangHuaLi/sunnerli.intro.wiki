@@ -40,11 +40,23 @@ The tools/language/framework I can use:
 7. Git & Markdown
 8. English & Chinese
 
-Group project Experiences
+Works / Experiences
 ---
-1. Easy-Guide     
-A Simple Smart Phone based Guiding System for Visually Impaired People 
+#### Group
 
-2. Gerli    
-An integration accounting system based on sentiment analysis
+1. EasyGuide - A Simple Smart Phone based Guiding System for Visually Impaired People 
+2. Gerli - An integration accounting system based on sentiment analysis
+
+#### Indivisual
+1. Cup2 - Identify the gate, buildings and butterfly by CNNs 
+2. MySimpleGirlfriend_2017 -  A simple girlfriend bot based on RNN and Seq2seq 
+
+#### Paper concept implementation
+
+1. RAM -  Re-implementation about the paper - Recurrent Models of Visual Attention 
+2. EDRAM-Tensorflow -  Implementation about EDRAM by tensorflow 
+3. RiR-Tensorflow -  Simplified implementation about ResNet in ResNet by tensorflow 
+4. Simple-Hourglass -  Simplified implementation about FCN-8, U-Net and RedNet in tensorflow with simple dataset 
+5. WGAN-tensorlayer -  DCGAN, WGAN and some experiments with tensorlayer 
+
 
