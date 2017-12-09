@@ -37,7 +37,8 @@ The tools/language/framework I can use:
 4. Keras
 5. Native Tensorflow
 6. Tensorlayer
-7. English & Chinese
+7. Git & Markdown
+8. English & Chinese
 
 Group project Experiences
 ---
