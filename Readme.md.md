@@ -23,7 +23,9 @@ Skill
 ---
 1. The fundamental concept about the **calculus** and **probability**, including some basic idea about the distribution and its measure which help me to understand the probability view of machine learning. 
 
-2. The fundamental concept about the machine learning, including simple discriminative model(LR, Bayesian LR, predictive LR, logistic regression, SVM and GP) and combinational model(Decision tree, random forest).    
+2. The fundamental concept about the **machine learning**, including parametric model(LR, Bayesian LR, predictive LR, logistic regression), memory based model(KNN, SVM and GP), combinational model(Decision tree, random forest) and clustering.    
+
+3. The fundamental concept about the **Deep learning**, including discriminative model(DNN, CNN, RNN, Seq2Seq) and generative model(GAN, DEGAN, WGAN)     
 
 Group project Experiences
 ---
