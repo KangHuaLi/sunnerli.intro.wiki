@@ -3,3 +3,5 @@
 <p align="center">
   <img src="https://avatars0.githubusercontent.com/u/11500871?s=400&v=4" width=256 height=256/>
 </p> 
+
+I'm not just study for study, but for enthusiastic for dreaming!!! Even though not being a genius, I will keep using my passion and ability to solve the some problem, and help my friends to solve their problem. Or maybe I can change the world for a little little bits.
