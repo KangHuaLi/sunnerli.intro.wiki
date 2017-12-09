@@ -19,3 +19,12 @@ Master degree of Institute of Computer Science and Engineering
 * National Taipei University  (2013/09 ~ 2017/06)    
 Bachelor degree of Computer Science and Information Engineering 
 
+Skill
+---
+1. The fundamental concept about the **calculus** and **probability**, including some basic idea about the distribution and its measure which help me to understand the probability view of machine learning. 
+
+2. The fundamental concept about the machine learning, including simple discriminative model(LR, Bayesian LR, predictive LR, logistic regression, SVM and GP) and combinational model(Decision tree, random forest).    
+
+Group project Experiences
+---
+1. d
