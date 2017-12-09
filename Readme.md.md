@@ -25,7 +25,18 @@ Skill
 
 2. The fundamental concept about the **machine learning**, including parametric model(LR, Bayesian LR, predictive LR, logistic regression), memory based model(KNN, SVM and GP), combinational model(Decision tree, random forest) and clustering.    
 
-3. The fundamental concept about the **Deep learning**, including discriminative model(DNN, CNN, RNN, Seq2Seq) and generative model(GAN, DEGAN, WGAN)     
+3. The fundamental concept about the **Deep learning**, including discriminative model(DNN, CNN, RNN, Seq2Seq) and generative model(GAN, DCGAN, WGAN)     
+
+Tools 
+---
+The tools/language/framework I can use:
+
+1. C
+2. C++
+3. Python
+4. Keras
+5. Native Tensorflow
+6. Tensorlayer
 
 Group project Experiences
 ---
