@@ -9,3 +9,8 @@ Hi! My name is sunner.
 </p> 
 
 I'm not just study for study, but getting enthusiastic for dreaming!!! Even though not being a genius, I will keep using my passion and ability to solve the some problem, and help my friends to solve their problem. Maybe I can change the world for a little little bits....
+
+### Education
+
+* National Chiao Tung University (2017/09 ~ now)
+Master degree of Institute of Computer Science and Engineering 
