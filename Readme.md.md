@@ -42,4 +42,9 @@ The tools/language/framework I can use:
 
 Group project Experiences
 ---
-1. d
+1. Easy-Guide     
+A Simple Smart Phone based Guiding System for Visually Impaired People 
+
+2. Gerli    
+An integration accounting system based on sentiment analysis
+
