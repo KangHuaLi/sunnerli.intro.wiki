@@ -61,7 +61,7 @@ Works / Experiences
 5. [WGAN-tensorlayer](https://github.com/SunnerLi/WGAN-tensorlayer) -  DCGAN, WGAN and some experiments with tensorlayer 
 
 
-Article
+Article or Note
 ---
 #### Official publication
 * Bor-Shing Lin, Cheng-Che Lee, and Pei-Ying Chiang, "Simple Smartphone-Based Guiding System for Visually Impaired People, " Sensors, vol. 17, no. 6, pp. 1-22, 2017.     
@@ -82,3 +82,13 @@ Date: Sep 10, 2017
 * Little observation about Multi-thread & Multi-model Implementation[[link](https://medium.com/@sunnerli/little-observation-about-multi-thread-multi-model-implementation-b4811654fb8f)]        
 Keywords: Deep Learning, TensorFlow        
 Date: Jul 7, 2017
+
+#### Note
+* Machine Learning Foundation Note    
+Link: [here](https://sunnerli.gitbooks.io/test-book/content/)      
+* Machine Learning Technique     
+Link: [here](https://sunnerli.gitbooks.io/test-book-also/content/)      
+* Pattern Recognition and Machine learning        
+Link: [here](https://sunnerli.gitbooks.io/prml/content/)       
+* The note of Natural Language Processing      
+Link: [here](https://sunnerli.gitbooks.io/test-book4/content/)     
