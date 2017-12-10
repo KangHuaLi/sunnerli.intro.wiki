@@ -63,4 +63,4 @@ Works / Experiences
 
 Official publication
 ---
-* Bor-Shing Lin, Cheng-Che Lee, and Pei-Ying Chiang, "Simple Smartphone-Based Guiding System for Visually Impaired People, " sensor, vol. 17, no. 6, pp. 1-22, 2017. 
+* Bor-Shing Lin, Cheng-Che Lee, and Pei-Ying Chiang, "Simple Smartphone-Based Guiding System for Visually Impaired People, " Sensors, vol. 17, no. 6, pp. 1-22, 2017.     
