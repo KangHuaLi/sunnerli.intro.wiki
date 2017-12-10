@@ -44,19 +44,19 @@ Works / Experiences
 ---
 #### Group
 
-1. EasyGuide - A Simple Smart Phone based Guiding System for Visually Impaired People 
-2. Gerli - An integration accounting system based on sentiment analysis
+1. [EasyGuide](https://github.com/SunnerLi/Easy-Guide) - A Simple Smart Phone based Guiding System for Visually Impaired People 
+2. [Gerli](https://github.com/SunnerLi/Gerli) - An integration accounting system based on sentiment analysis
 
 #### Indivisual
-1. Cup2 - Identify the gate, buildings and butterfly by CNNs 
-2. MySimpleGirlfriend_2017 -  A simple girlfriend bot based on RNN and Seq2seq 
+1. [Cup2](https://github.com/SunnerLi/Cup2) - Identify the gate, buildings and butterfly by CNNs 
+2. [MySimpleGirlfriend_2017](https://github.com/SunnerLi/MySimpleGirlfriend_2017) -  A simple girlfriend bot based on RNN and Seq2seq 
 
 #### Paper concept implementation
 
-1. RAM -  Re-implementation about the paper - Recurrent Models of Visual Attention 
-2. EDRAM-Tensorflow -  Implementation about EDRAM by tensorflow 
-3. RiR-Tensorflow -  Simplified implementation about ResNet in ResNet by tensorflow 
-4. Simple-Hourglass -  Simplified implementation about FCN-8, U-Net and RedNet in tensorflow with simple dataset 
-5. WGAN-tensorlayer -  DCGAN, WGAN and some experiments with tensorlayer 
+1. [RAM](https://github.com/SunnerLi/RAM) -  Re-implementation about the paper - Recurrent Models of Visual Attention 
+2. [EDRAM-Tensorflow](https://github.com/SunnerLi/EDRAM-Tensorflow) -  Implementation about EDRAM by tensorflow 
+3. [RiR-Tensorflow](https://github.com/SunnerLi/RiR-Tensorflow) -  Simplified implementation about ResNet in ResNet by tensorflow 
+4. [Simple-Hourglass](https://github.com/SunnerLi/Simple-Hourglass) -  Simplified implementation about FCN-8, U-Net and RedNet in tensorflow with simple dataset 
+5. [WGAN-tensorlayer](https://github.com/SunnerLi/WGAN-tensorlayer) -  DCGAN, WGAN and some experiments with tensorlayer 
 
 
