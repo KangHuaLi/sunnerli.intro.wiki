@@ -50,6 +50,7 @@ Works / Experiences
 #### Indivisual
 1. [Cup2](https://github.com/SunnerLi/Cup2) - Identify the gate, buildings and butterfly by CNNs 
 2. [MySimpleGirlfriend_2017](https://github.com/SunnerLi/MySimpleGirlfriend_2017) -  A simple girlfriend bot based on RNN and Seq2seq 
+3. [Embedding-lookdown](https://github.com/SunnerLi/Embedding-lookdown) - A simple tensorlayer extension to deal with the reverse of embedding-lookup
 
 #### Paper concept implementation
 
