@@ -67,5 +67,13 @@ Article
 * Bor-Shing Lin, Cheng-Che Lee, and Pei-Ying Chiang, "Simple Smartphone-Based Guiding System for Visually Impaired People, " Sensors, vol. 17, no. 6, pp. 1-22, 2017.     
 
 #### Blog
-* The story about WGAN [link]
+* The story about WGAN [[link](https://medium.com/@sunnerli/the-story-about-wgan-784be5acd84c)]    
 (Nov 22, 2017)
+* Simple Introduction about Hourglass-like Model[[link](https://medium.com/@sunnerli/simple-introduction-about-hourglass-like-model-11ee7c30138)]
+(Oct 17, 2017)
+* An Interesting Idea toward CNN — Residual[[link](https://medium.com/@sunnerli/an-interesting-idea-toward-cnn-residual-4bb54040b9a)]
+(Sep 25, 2017)
+* Visual Attention in Deep Learning[[link](https://medium.com/@sunnerli/visual-attention-in-deep-learning-77653f611855)]
+(Sep 10, 2017)
+* Little observation about Multi-thread & Multi-model Implementation[[link](https://medium.com/@sunnerli/little-observation-about-multi-thread-multi-model-implementation-b4811654fb8f)]
+(Jul 7, 2017)
